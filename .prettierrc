@@ -1,0 +1,10 @@
+{
+  "plugins": ["prettier-plugin-rust", "prettier-plugin-toml", "prettier-plugin-sql"],
+  "printWidth": 100,
+  "semi": true,
+  "overrides": [
+    { "files": ["*.rs"], "options": { "parser": "rust" } },
+    { "files": ["*.json"], "options": { "parser": "json" } },
+    { "files": ["*.toml"], "options": { "parser": "toml" } }
+  ]
+}
